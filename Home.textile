@@ -1,0 +1,21 @@
+Welcome to the mainProject wiki created by Niyayesh Yousfian!
+-Inspired by block breaking!
+-Environment:
+* classic dark and blue
+-Feel:
+* Fast action
+-Goal:
+* Breaking all existing blocks
+-Color:
+* dark colors and blue
+-Music:
+* Hans Zimmer Cornfield Chase
+Gameplay Feature Ideas:
+* Classic 3 health bar that will be loosed when ball passes the bottom border!
+* Power-ups like more powerful ball, double and triple balls, extra health bar, lowering the speed, increasing the size of the ball!
+* power-downs like increasing the speed, decreasing the size of the ball, health bar taker!
+* different sort of blocks like wood, iron, gold that each one has its own health!
+* some blocks will contain power ups and downs that will be marked by a special color!
+
+
+
